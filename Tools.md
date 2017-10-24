@@ -2,6 +2,8 @@
 ## HTML
 ## CSS
 ## JavaScript
+## Bootstrap
+Bootstrap is a framework for HTML, CSS, and JavaScript.  Our project only utilizes Bootstrap’s CSS component which is very useful for making websites responsive to different sized displays.  By setting up a <div> with Bootstrap’s row class and then internal <div>s for each column, Bootstrap will arrange the columns differently depending on the screen size.
 
 # Back-End
 ## Python3.5
