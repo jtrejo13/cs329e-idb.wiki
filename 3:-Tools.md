@@ -64,3 +64,8 @@ The standard flask directory includes a templates folder and a static folder. Wh
 Jinja2 (http://jinja.pocoo.org/docs/2.9/) is a language to build HTML templates for Python.  First, a base template is created which acts as a skeleton containing blocks. Child templates can overwrite these blocks; anything not specified by the child template will remain the same as the base template.  Flask is used to render each child template when its url is accessed, which extends the base template and builds the HTML file on command.
 
 # Embedding-Media Services
+Right now, the only embedded media we include on the website are YouTube videos. YouTube actually provides the code to embed videos when you click "share" on a video and then "embed." The code is simple:
+
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/hT_nvWreIhg" frameborder="0" allowfullscreen></iframe>`
+
+For now, that's all we have for embedded media.
