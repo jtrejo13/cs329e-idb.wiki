@@ -1,4 +1,4 @@
 # What is the problem?
 
 # What are the use cases?
-Users can browse the website for information about songs, albums, and artists.
+Users can browse the website for information about songs, albums, and artists. The website provides details about each of these pillars. Users can learn the artist, album, duration, year of release, and genre for a particular song. For albums, we provide the artist, genre, year of release, and track listing. Finally, users can find more information about artists and bands, including the number of members, the year the group formed, the place the group formed, the number of albums released, and a list of all albums released by that group. Linking between these pages makes it easy for users to browse and explore this information.
