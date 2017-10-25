@@ -10,6 +10,31 @@ Bootstrap is a framework for HTML, CSS, and JavaScript. This framework is free a
 
 # Back-End
 ## Python3.5
+Python is a high-level object-oriented programming language. It is used in a wide variety of fields because it is syntactically simpler than some other programming languages like C++ or Java.
+
+Using the python interpreter in the console, you can access "The Zen of Python" with the command `import this`:
+
+"The Zen of Python, by Tim Peters 
+
+Beautiful is better than ugly. 
+Explicit is better than implicit. 
+Simple is better than complex. 
+Complex is better than complicated. 
+Flat is better than nested. 
+Sparse is better than dense. 
+Readability counts. 
+Special cases aren't special enough to break the rules. 
+Although practicality beats purity. 
+Errors should never pass silently. 
+Unless explicitly silenced. 
+In the face of ambiguity, refuse the temptation to guess. 
+There should be one-- and preferably only one --obvious way to do it. 
+Although that way may not be obvious at first unless you're Dutch. 
+Now is better than never. 
+Although never is often better than *right* now. 
+If the implementation is hard to explain, it's a bad idea. 
+If the implementation is easy to explain, it may be a good idea. 
+Namespaces are one honking great idea -- let's do more of those!"
 ## Flask0.12.2
 Flask is a Python microframework. It can be used for routing web pages, and it works with Jinja templates to render HTML from separate files. Set up can be as simple as this: 
 
@@ -34,7 +59,7 @@ A function for that URL can then be defined, including a return:
 
 Instead of returning HTML directly in this function, flask can render an HTML template.
 
-The standard flask directory includes a templates folder and a static folder. When rendering a template, flask automatically looks in the template folder. The static folder can be used for images.
+The standard flask directory includes a templates folder and a static folder. When rendering a template, flask automatically looks in the template folder. The static folder can be used for image, CSS, and json files.
 ## Jinja2.9.6
 Jinja2 (http://jinja.pocoo.org/docs/2.9/) is a language to build HTML templates for Python.  First, a base template is created which acts as a skeleton containing blocks. Child templates can overwrite these blocks; anything not specified by the child template will remain the same as the base template.  Flask is used to render each child template when its url is accessed, which extends the base template and builds the HTML file on command.
 
