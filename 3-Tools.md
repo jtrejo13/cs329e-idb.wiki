@@ -17,7 +17,24 @@ Flask is a Python microframework. It can be used for routing web pages, and it w
 
 `$ FLASK_APP=hello.py flask run`
 
-` * Running on http://localhost:5000/`
+`* Running on http://localhost:5000/`
+
+In order to use Flask objects, the Flask class must be imported from flask.
+`from flask import Flask`
+A flask object can then be created as such:
+`app = Flask(__name__)`
+
+In order to route specific URLs using flask, @app.route is used:
+`@app.route('/')`
+A function for that URL can then be defined, including a return:
+
+`def hello_world():`
+
+`    return 'Hello, World!'`
+
+Instead of returning HTML directly in this function, flask can render an HTML template.
+
+The standard flask directory includes a templates folder and a static folder. When rendering a template, flask automatically looks in the template folder. The static folder can be used for images.
 ## Jinja2.9.6
 Jinja2 (http://jinja.pocoo.org/docs/2.9/) is a language to build HTML templates for Python.  First, a base template is created which acts as a skeleton containing blocks. Child templates can overwrite these blocks; anything not specified by the child template will remain the same as the base template.  Flask is used to render each child template when its url is accessed, which extends the base template and builds the HTML file on command.
 
