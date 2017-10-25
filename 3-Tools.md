@@ -12,7 +12,7 @@ Bootstrap is a framework for HTML, CSS, and JavaScript. This framework is free a
 ## Python3.5
 Python is a high-level object-oriented programming language. It is used in a wide variety of fields because it is syntactically simpler than some other programming languages like C++ or Java.
 
-Using the python interpreter in the console, you can access "The Zen of Python" with the command `import this`:
+Using the python interpreter in the console, you can access "The Zen of Python" with the command `import this`. This describes some of the philosophy of Python:
 
 "The Zen of Python, by Tim Peters 
 
