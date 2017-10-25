@@ -2,7 +2,7 @@
 
 # Group Name: NetTunes
 
-## Group Members:
+# Group Members:
 * Chris Johnson
 * Ruth Mendez
 * Yu Lu
