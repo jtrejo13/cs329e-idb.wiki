@@ -32,7 +32,7 @@ Story estimate: 5 hours
 
 Actual implementation time: 10 hours
 
-
+The about page used the same Flask and HTML structure as the model pages. This story took somewhat longer to implement than expected because of issues with styling and with the unit tests. We addressed styling with CSS and Bootstrap as usual, but had to change some things once we deployed on GCP. We also had to debug the unit tests when deployed on GCP, because sometimes the tests would cause the database to go down, crashing the entire website.
 
 ## 6: Write a 3000 technical report detailing technologies and methodologies used in the development of the webpage
 Story estimate: 5 hours
